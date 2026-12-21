@@ -113,4 +113,4 @@ app = gr.Interface(fn=image_classifier, inputs=img_widget,
                    flagging_mode='never')
 
 # Запускаем приложение
-app.launch()
+app.launch(server_name="0.0.0.0", server_port=3000)
