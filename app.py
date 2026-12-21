@@ -103,7 +103,7 @@ transform = transforms.Compose([
 
 # Названия классов
 labels = [
-   Jackie Chan", "Tom Holland", "Jack Black",
+   Jackie Chan", "Tom Holland", "Jack Black"
 ]
 
 # Добавляем виджеты в интерфейс
